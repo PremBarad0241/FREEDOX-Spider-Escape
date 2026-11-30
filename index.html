@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#070b18">
+
+    <meta name="description"
+        content="FREEDOX - The Spider Escape. An immersive adventure maze game powered by DFS, stack and backtracking.">
+
+    <meta name="author" content="FREEDOX Game Studio">
+    <meta name="application-name" content="FREEDOX">
+
+    <title>FREEDOX | The Spider Escape</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND EFFECTS -->
+    <div class="background-effects" aria-hidden="true">
+
+        <div class="gradient-orb orb-one"></div>
+        <div class="gradient-orb orb-two"></div>
+        <div class="gradient-orb orb-three"></div>
+
+        <div class="background-grid"></div>
+
+    </div>
+
+    <!-- MAIN GAME CONTAINER -->
+    <div class="game-container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="header-logo">
+
+                <span class="logo-icon">🕷️</span>
+
+                <div class="logo-text">
+                    <h1>FREEDOX</h1>
+                    <p>THE SPIDER ESCAPE</p>
+                </div>
+
+            </div>
+
+            <div class="header-status">
+                <span class="status-dot"></span>
+                <span>SYSTEM ONLINE</span>
+            </div>
+
+        </header>
+
+        <!-- MAIN MENU -->
+        <main class="welcome-screen" id="welcomeScreen">
+
+            <div class="menu-content">
+
+                <!-- GAME VERSION -->
+                <div class="game-version">
+
+                    <span class="version-line"></span>
+
+                    <span>ULTIMATE MAZE ADVENTURE</span>
+
+                    <span class="version-line"></span>
+
+                </div>
+
+                <!-- SPIDER ANIMATION -->
+                <div class="spider-container">
+
+                    <div class="spider-glow"></div>
+
+                    <div class="spider">
+                        🕷️
+                    </div>
+
+                    <div class="spider-ring ring-one"></div>
+                    <div class="spider-ring ring-two"></div>
+
+                </div>
+
+                <!-- GAME TITLE -->
+                <h2 class="main-title">
+                    ESCAPE THE
+                    <span>MAZE</span>
+                </h2>
+
+                <!-- DESCRIPTION -->
+                <p class="game-description">
+                    Trapped inside a mysterious maze?
+
+                    Use your intelligence, collect hidden keys,
+                    avoid deadly traps and discover the path
+                    to freedom.
+                </p>
+
+                <!-- GAME FEATURES -->
+                <div class="game-features">
+
+                    <div class="feature-card">
+
+                        <span class="feature-icon">⚡</span>
+
+                        <div>
+                            <h3>DFS ALGORITHM</h3>
+                            <p>Dynamic Maze Generation</p>
+                        </div>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        <span class="feature-icon">🧩</span>
+
+                        <div>
+                            <h3>BACKTRACKING</h3>
+                            <p>Stack Based Navigation</p>
+                        </div>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        <span class="feature-icon">🔑</span>
+
+                        <div>
+                            <h3>KEY COLLECTION</h3>
+                            <p>Unlock Your Freedom</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- START BUTTON -->
+                <button
+                    type="button"
+                    id="startBtn"
+                    class="start-button">
+
+                    <span class="button-icon">▶</span>
+
+                    <span>START ADVENTURE</span>
+
+                    <span class="button-arrow">→</span>
+
+                </button>
+
+                <!-- MENU HINT -->
+                <p class="menu-hint">
+                    PRESS START TO BEGIN YOUR JOURNEY
+                </p>
+
+            </div>
+
+        </main>
+
+        <!-- GAME SCREEN -->
+        <section
+            id="gameScreen"
+            class="game-screen"
+            hidden
+            aria-label="FREEDOX game area">
+
+            <!--
+                GAME HUD, CANVAS, CONTROLS AND MESSAGES
+                ARE GENERATED DYNAMICALLY BY game.js
+            -->
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <div class="footer-line"></div>
+
+            <p>
+                FREEDOX © 2026
+                <span>|</span>
+                THE SPIDER ESCAPE
+                <span>|</span>
+                DSA ADVENTURE GAME
+            </p>
+
+            <div class="footer-credit">
+                POWERED BY DFS + STACK + BACKTRACKING
+            </div>
+
+        </footer>
+
+    </div>
+
+    <!-- =====================================
+         FREEDOX GAME ENGINE
+         IMPORTANT: DO NOT CHANGE SCRIPT ORDER
+    ====================================== -->
+
+    <!-- 1. Maze Generation -->
+    <script src="js/maze.js"></script>
+
+    <!-- 2. Sound Engine -->
+    <script src="js/audio.js"></script>
+
+    <!-- 3. Local Storage -->
+    <script src="js/storage.js"></script>
+
+    <!-- 4. Visual Effects -->
+    <script src="js/effects.js"></script>
+
+    <!-- 5. Keyboard and Mobile Controls -->
+    <script src="js/controls.js"></script>
+
+    <!-- 6. Main Game Engine -->
+    <script src="js/game.js"></script>
+
+</body>
+</html>
